@@ -56,6 +56,7 @@ The html page contains the board with angular js element ng-repeat. The page dis
 b.Javascript page
 
 This page consists of all the game logic to set and reset the board when started. It checks if the game is over by checking rows, columns, diagonal and tie-case. It also contains the logic to flip a cell.
+
 ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-2/Documentation/t1c2.PNG)
 ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-2/Documentation/t1c3.PNG)
 ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-2/Documentation/t1c4.PNG)
@@ -70,13 +71,15 @@ Home page. The game starts with player X’s turn
 ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-2/Documentation/t1o1.PNG)
 
 After a tile is clicked, message displays “Player O’s turn”
-![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-2/Documentation/t1o2.PNG)
-
-Diagonal win – Message displays who won. Also a new game button is enabled.
-![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-2/Documentation/t1o3.PNG)
-
-Horizontal win.
 ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-2/Documentation/t1o4.PNG)
 
+Diagonal win – Message displays who won. Also a new game button is enabled.
+![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-2/Documentation/t1o2.PNG)
+
+Horizontal win.
+
+![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-2/Documentation/t1o3.PNG)
+
 Tie situation.
+
 ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-2/Documentation/t1o5.PNG)
