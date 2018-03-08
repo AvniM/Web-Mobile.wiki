@@ -22,7 +22,7 @@ When the user hits Search button without entering any keywords, the API will fet
 Upon searching by keywords, top 10 videos will be embedded along with their titles
 ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-3/Documentation/output13.PNG)
 
-When the user plays the embedded videos,
+When the user plays the embedded videos
 ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-3/Documentation/output14.PNG)
 
 
