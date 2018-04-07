@@ -22,8 +22,10 @@ The main activity consists of buttons for Sign in and Sign Up. I have used Relat
 **b.	Sign In Activity**
 The login activity consists of manual login and Facebook(social) login with all proper validations. I have used Linear Vertical layout and Linear Horizontal layout for this page.
 
+This activity has a manual login, Facebook login and a toggle for Register in the bottom. When clicked on Facebook login, it connected with my Facebook credentials. We can logout by clicking the Logout button for Facebook. Validation for manual login consists of – invalid username/password and null check.
 
-| This activity has a manual login, Facebook login and a toggle for Register in the bottom.	| When clicked on Facebook login, it connected with my Facebook credentials. We can logout by clicking the Logout button for Facebook. | Validation for manual login – invalid username/password | Validation for manual login |
+
+| Login Page | Facebook login | Validation | Validation |
 | --- | --- | --- | --- |
 | ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-4/Documentation/login1.png) | ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-4/Documentation/login2.png) | ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-4/Documentation/login3.png) | ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-4/Documentation/login4.png) |
 
