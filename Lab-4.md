@@ -1,7 +1,5 @@
---------------------------------------------------------------------------------------------------------------------------------------
-CS5590 Mobile – Lab 4 –Report
-#26, Avni Mehta
---------------------------------------------------------------------------------------------------------------------------------------
+## [Link to source code](https://github.com/AvniM/Web-Mobile/tree/master/Lab/Lab-4/Source/)
+
 ## Objective:
 To create an android application that contains manual and social login, sign up and various other activities with different layouts. 
 
@@ -27,30 +25,25 @@ The login activity consists of manual login and Facebook(social) login with all 
 
 | This activity has a manual login, Facebook login and a toggle for Register in the bottom.	| When clicked on Facebook login, it connected with my Facebook credentials. We can logout by clicking the Logout button for Facebook. | Validation for manual login – invalid username/password | Validation for manual login |
 | --- | --- | --- | --- |
-| ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-4/Documentation/login1.PNG) | ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-4/Documentation/login2.PNG) | ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-4/Documentation/login3.PNG) | ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-4/Documentation/login4.PNG) |
+| ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-4/Documentation/login1.png) | ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-4/Documentation/login2.png) | ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-4/Documentation/login3.png) | ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-4/Documentation/login4.png) |
 
 **c.	Sign Up Activity**
 I have used Linear Horizontal Layout and Linear Vertical Layout for this page.
 The sign up activity consists of all required fields and also a toggle for Login in the bottom	Validation for sign up activity	Validation for sign up activity
  	 	 
-
-d.	Home Activity
+**d.	Home Activity**
 The home activity consists of 4 image buttons. I have used Grid layout for this page.
  
-e.	Topics Activity
+**e.	Topics Activity**
 The topics activity lists the topics and number of cheatsheets in a tabular format. I have used Table Layout for this page.
  
-
-f.	Cheat sheet Activity
+**f.	Cheat sheet Activity**
 The cheat sheet activity lists all topics in a scrollable list view. When clicked on a topic, a toast says Downloading.
 List view of topics..	Scrollable	When clicked on Machine Learning
  	 	 
-
-
-g.	Settings and Help Activities
+**g.	Settings and Help Activities**
 The settings and help activities consists of Linear Layout and Relative layout.
 Settings – Delete Account	Settings – Logout	Help
  	 	 
-
-Code:
+## Code:
 The source code is uploaded to Github.
