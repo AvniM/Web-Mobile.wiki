@@ -43,10 +43,12 @@ The sign up activity consists of all required fields and also a toggle for Login
 		 
 **d.	Home Activity**
 The home activity consists of 4 image buttons. I have used **Constraint Layout and Grid layout** for this page.
+
 ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-4/Documentation/home.png)
  
 **e.	Topics Activity**
 The topics activity lists the topics and number of cheatsheets in a tabular format. I have used **Table Layout** for this page.
+
 ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-4/Documentation/topics.png)
 
 **f.	Cheat sheet Activity**
