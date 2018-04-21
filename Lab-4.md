@@ -18,6 +18,8 @@ I have implemented the following layouts and views in this application:
 ## Application flow:
 **a.	Main Activity**
 The main activity consists of buttons for Sign in and Sign Up. I have used **Relative layout** for this page.
+![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-4/Documentation/main.png)
+
 
 **b.	Sign In Activity**
 The login activity consists of manual login and Facebook(social) login with all proper validations. I have used **Relative Layout, Linear Vertical layout and Linear Horizontal layout** for this page.
