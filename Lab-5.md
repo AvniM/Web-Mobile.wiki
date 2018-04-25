@@ -16,8 +16,11 @@
 An incomplete application was provided with a list of TODOs. 
 
 	Several global variables have been declared (before onCreate). 
+
 	First, an instance of the SensorManager is generated using the method getSystemService(SENSOR_SERVICE)
+
 	Then for that sensorManager, we get an Accelerometer sensor. Accelerometer is used to counting number of steps.
+
 	For the next steps, I am getting views for Start button, Stop button and Steps Text View.
 
 
@@ -34,6 +37,7 @@ The code is executing fine and I will explain the main points:
 ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-5/Documentation/t2c2.PNG)
 
 	The main logic to draw a box with happiness %, left eye % and right eye% is in FileGraphic.java
+
 	The draw function is overridden, and a canvas is drawn with calculated offsets. The happiness%, right eye% and left eye% is calculated using face.getIsSmilingProbability(), face.getIsRightEyeOpenProbability() and face.getIsLeftEyeOpenProbability() respectively.
  
 ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-5/Documentation/t2c3.PNG)
