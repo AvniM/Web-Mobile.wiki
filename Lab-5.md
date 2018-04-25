@@ -60,6 +60,9 @@ The code is executing fine and I will explain the main points:
 
 **2.	Face Tracker**
 
+I have selected Google images of people with various levels of happiness and eye positions.
+
+
 | Happy Person, Open Eyes | Happy Person, Half-closed eyes |
 | --- | --- |
 | Happiness = 98%, L. Eye = 100%, R. Eye = 99% | Happiness = 95%, L. Eye = 19%, R. Eye = 29% |
