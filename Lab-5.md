@@ -49,12 +49,12 @@ The code is executing fine and I will explain the main points:
 
 | User Interface | When Click on Start, and walk few steps |
 | --- | --- |
-| ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-5/Documentation/t1o1.PNG) | ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-5/Documentation/t1o2.PNG) |
+| ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-5/Documentation/t1o1.png) | ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-5/Documentation/t1o2.png) |
 
 
 | As we walk, the count increases | On clicking Stop, #steps doesn’t increase when we walk |
 | --- | --- |
-| ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-5/Documentation/t1o3.PNG) | ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-5/Documentation/t1o4.PNG) |
+| ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-5/Documentation/t1o3.png) | ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-5/Documentation/t1o4.png) |
 
 
 
