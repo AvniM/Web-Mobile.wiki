@@ -63,13 +63,13 @@ The code is executing fine and I will explain the main points:
 | Happy Person, Open Eyes | Happy Person, Half-closed eyes |
 | --- | --- |
 | Happiness = 98%, L. Eye = 100%, R. Eye = 99% | Happiness = 95%, L. Eye = 19%, R. Eye = 29% |
-| ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-5/Documentation/t2o1.PNG) | ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-5/Documentation/t2o2.PNG) |
+| ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-5/Documentation/t2o1.png) | ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-5/Documentation/t2o2.png) |
 
 
 | Unhappy Person, Open Eyes | 
 | --- |
 | Happiness = 28%, L. Eye = 99%, R. Eye = 86% |
-| ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-5/Documentation/t2o3.PNG) |
+| ![](https://github.com/AvniM/Web-Mobile/blob/master/Lab/Lab-5/Documentation/t2o3.png) |
 
 
 ## Code:
