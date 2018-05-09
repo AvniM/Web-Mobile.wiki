@@ -13,21 +13,16 @@ I have added a new calendar activity to the existing app of pizza order. The cod
 
 ## Output:
 
-Main screen for Pizza Order
 
-![](https://github.com/AvniM/Web-Mobile/blob/master/ICP7/Documentation/t1o1.png)
+| Main screen for Pizza Order | When user clicks on select date button |
+| --- | --- |
+| ![](https://github.com/AvniM/Web-Mobile/blob/master/ICP7/Documentation/t1o1.png) | ![](https://github.com/AvniM/Web-Mobile/blob/master/ICP7/Documentation/t1o2.png) |
 
-When user clicks on select date button
 
-![](https://github.com/AvniM/Web-Mobile/blob/master/ICP7/Documentation/t1o2.png)
 
-When user changes date
-
-![](https://github.com/AvniM/Web-Mobile/blob/master/ICP7/Documentation/t1o3.png)
-
-Another selected date
-
-![](https://github.com/AvniM/Web-Mobile/blob/master/ICP7/Documentation/t1o4.png)
+| When user changes date | When user changes date |
+| --- | --- |
+| ![](https://github.com/AvniM/Web-Mobile/blob/master/ICP7/Documentation/t1o3.png) | ![](https://github.com/AvniM/Web-Mobile/blob/master/ICP7/Documentation/t1o4.png) |
 
 
 ## Task 2:
